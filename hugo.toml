@@ -17,6 +17,7 @@ enableEmoji = true
   env = "production"
   description = "计科在读，记录学习、踩坑和一些想不明白的事"
   author = "煜轩"
+  comments = true
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowShareButtons = true
@@ -47,6 +48,18 @@ enableEmoji = true
     name = "github"
     url = "https://github.com/Eugene-Moink"
 
+  [params.giscus]
+    repo = "Eugene-Moink/Eugene-Moink.github.io"
+    repoId = "R_kgDOWGgL2g"
+    category = "Comments"
+    categoryId = ""
+    mapping = "pathname"
+    strict = "0"
+    reactionsEnabled = "1"
+    emitMetadata = "0"
+    inputPosition = "top"
+    lang = "zh-CN"
+
 [markup]
   [markup.highlight]
     noClasses = false
@@ -60,11 +73,6 @@ enableEmoji = true
   name = "时间轴"
   url = "/timeline/"
   weight = 15
-
-[[menu.main]]
-  name = "归档"
-  url = "/archives/"
-  weight = 20
 
 [[menu.main]]
   name = "标签"

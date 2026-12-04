@@ -1,0 +1,13 @@
+/* giscus 评论区 */
+
+.giscus-wrap {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--tertiary);
+}
+
+.giscus-wrap .giscus-frame,
+.giscus-wrap iframe {
+  width: 100%;
+  border: none;
+}
