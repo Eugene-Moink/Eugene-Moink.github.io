@@ -1,19 +1,26 @@
-/* 时间轴页（layouts/timeline.html 配套样式） */
+/* 时间轴页（layouts/timeline.html 配套样式）：纵向，最新在上 */
+
+.timeline {
+  margin-top: 0.5rem;
+}
 
 .timeline-year {
-  margin-bottom: 2rem;
+  margin-bottom: 2.4rem;
 }
 
 .timeline-year-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-size: 1.5rem;
   font-weight: 700;
-  margin: 2.2rem 0 0.8rem;
+  margin: 2.2rem 0 1rem;
   padding-bottom: 0.35rem;
   border-bottom: 2px solid var(--tertiary);
   line-height: 1.4;
 }
 
-.timeline-year-title:first-child {
+.timeline-year-title:first-of-type {
   margin-top: 0.5rem;
 }
 
@@ -29,32 +36,60 @@
 }
 
 .timeline-month {
-  margin: 1rem 0 1.4rem;
+  margin: 1.1rem 0 1.6rem;
 }
 
 .timeline-month-title {
-  font-size: 1rem;
+  position: relative;
+  font-size: 0.95rem;
   font-weight: 600;
   color: var(--secondary);
-  margin: 0 0 0.6rem;
-  padding: 0;
+  margin: 0 0 0.7rem;
+  padding-left: 0.9rem;
   border: none;
 }
 
+.timeline-month-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--tertiary);
+}
+
+/* 竖线 + 条目 */
 .timeline-list {
   list-style: none;
-  margin: 0;
-  padding: 0;
+  margin: 0 0 0 0.9rem;
+  padding: 0 0 0 1.1rem;
+  border-left: 2px solid var(--tertiary);
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem 1.1rem;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 
 .timeline-item {
+  position: relative;
   display: flex;
   align-items: baseline;
-  gap: 0.4rem;
-  max-width: 100%;
+  gap: 0.6rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.1rem;
+  top: 0.5em;
+  width: 8px;
+  height: 8px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--theme);
+  border: 2px solid var(--secondary);
+  box-sizing: border-box;
 }
 
 .timeline-date {
@@ -62,6 +97,7 @@
   font-size: 0.8rem;
   color: var(--secondary);
   flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 .timeline-link {
@@ -76,7 +112,7 @@
 }
 
 .timeline-total {
-  margin-top: 2.5rem;
+  margin-top: 1.5rem;
   font-size: 0.85rem;
   color: var(--secondary);
   text-align: right;
@@ -84,7 +120,10 @@
 
 @media (max-width: 620px) {
   .timeline-list {
+    padding-left: 0.9rem;
+  }
+  .timeline-item {
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.1rem;
   }
 }
