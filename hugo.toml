@@ -52,12 +52,12 @@ enableEmoji = true
     repo = "Eugene-Moink/Eugene-Moink.github.io"
     repoId = "R_kgDOWGgL2g"
     category = "Comments"
-    categoryId = ""
+    categoryId = "DIC_kwDOWGgL2s4DMoyj"
     mapping = "pathname"
     strict = "0"
     reactionsEnabled = "1"
     emitMetadata = "0"
-    inputPosition = "top"
+    inputPosition = "bottom"
     lang = "zh-CN"
 
 [markup]
