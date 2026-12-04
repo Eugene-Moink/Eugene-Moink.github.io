@@ -1,8 +1,47 @@
-{{- /* 页脚统计：不蒜子 */ -}}
-{{- if not site.Params.hideBusuanzi }}
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<div class="site-stats" id="site-stats">
-  <span id="busuanzi_container_site_pv">总访问 <span id="busuanzi_value_site_pv">–</span> 次</span>
-  <span id="busuanzi_container_site_uv">访客 <span id="busuanzi_value_site_uv">–</span> 人</span>
+{{- /* 页脚：站点统计 + 访问量 */ -}}
+{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections -}}
+{{- $words := 0 -}}
+{{- $read := 0 -}}
+{{- range $pages -}}
+  {{- $words = add $words .WordCount -}}
+  {{- $read = add $read .ReadingTime -}}
+{{- end -}}
+
+{{- /* 字数：过万显示成 x.x 万 */ -}}
+{{- $wordText := "" -}}
+{{- if ge $words 10000 -}}
+  {{- $d := div (mul $words 10) 10000 -}}
+  {{- $wordText = printf "%d.%d 万" (div $d 10) (mod $d 10) -}}
+{{- else -}}
+  {{- $wordText = printf "%d" $words -}}
+{{- end -}}
+
+{{- $hours := div $read 60 -}}
+{{- $mins := mod $read 60 -}}
+
+<div class="site-meta" id="site-meta">
+  <span class="site-meta-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+      <path d="M14 2v6h6"></path>
+    </svg>
+    {{ $wordText }} 字
+  </span>
+  <span class="site-meta-sep">|</span>
+  <span class="site-meta-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9"></circle>
+      <path d="M12 7v5l3 2"></path>
+    </svg>
+    {{ printf "%d:%02d" $hours $mins }}
+  </span>
+  <span class="site-meta-sep">|</span>
+  <span class="site-meta-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 6h16"></path>
+      <path d="M4 12h16"></path>
+      <path d="M4 18h10"></path>
+    </svg>
+    {{ len $pages }} 篇
+  </span>
 </div>
-{{- end }}

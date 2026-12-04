@@ -1,12 +1,42 @@
-/* 页脚访问统计（不蒜子） */
+/* 页脚：字数 / 阅读时长 / 篇数，以及访问量 */
+
+.site-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.7rem;
+  font-size: 0.82rem;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.site-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.site-meta-item svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.site-meta-sep {
+  color: var(--tertiary);
+}
 
 .site-stats {
   display: flex;
   justify-content: center;
   gap: 1.2rem;
-  margin-top: 0.6rem;
-  font-size: 0.78rem;
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
   color: var(--secondary);
+  opacity: 0.85;
 }
 
 .site-stats span {
