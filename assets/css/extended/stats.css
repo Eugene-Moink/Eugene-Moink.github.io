@@ -1,4 +1,4 @@
-/* 页脚：字数 / 阅读时长 / 篇数，以及访问量 */
+/* 页脚：字数 / 阅读时长 / 篇数 */
 
 .site-meta {
   display: flex;
@@ -27,18 +27,4 @@
 
 .site-meta-sep {
   color: var(--tertiary);
-}
-
-.site-stats {
-  display: flex;
-  justify-content: center;
-  gap: 1.2rem;
-  margin-top: 0.4rem;
-  font-size: 0.75rem;
-  color: var(--secondary);
-  opacity: 0.85;
-}
-
-.site-stats span {
-  white-space: nowrap;
 }
