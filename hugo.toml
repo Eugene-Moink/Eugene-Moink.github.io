@@ -1,7 +1,7 @@
 baseURL = "https://eugene-moink.github.io/"
 locale = "zh-cn"
 defaultContentLanguage = "zh"
-title = "小狼的博客"
+title = "煜轩的博客"
 theme = "PaperMod"
 hasCJKLanguage = true
 enableRobotsTXT = true
@@ -16,7 +16,7 @@ enableEmoji = true
 [params]
   env = "production"
   description = "计科在读，记录学习、踩坑和一些想不明白的事"
-  author = "小狼"
+  author = "煜轩"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowShareButtons = true
@@ -26,9 +26,22 @@ enableEmoji = true
   ShowToc = true
   TocOpen = false
 
-  [params.homeInfoParams]
-    Title = "你好，我是小狼"
-    Content = "计科在读。这里记下学到的、踩过的坑，和一些还没想明白的事。"
+  [params.profileMode]
+    enabled = true
+    imageUrl = "avatar.png"
+    imageTitle = "煜轩"
+    imageWidth = 150
+    imageHeight = 150
+    title = "煜轩"
+    subtitle = "计科在读 · 记录学习与踩坑"
+
+    [[params.profileMode.buttons]]
+      name = "文章"
+      url = "/posts/"
+
+    [[params.profileMode.buttons]]
+      name = "关于"
+      url = "/about/"
 
   [[params.socialIcons]]
     name = "github"
@@ -37,3 +50,23 @@ enableEmoji = true
 [markup]
   [markup.highlight]
     noClasses = false
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "归档"
+  url = "/archives/"
+  weight = 20
+
+[[menu.main]]
+  name = "标签"
+  url = "/tags/"
+  weight = 30
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 40
