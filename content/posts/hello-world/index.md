@@ -6,9 +6,9 @@ date = 2026-12-04T15:00:00+08:00
 
 draft = false
 
-tags = \["随笔"]
+tags = ["随笔"]
 
-categories = \["生活"]
+categories = ["生活"]
 
 ShowToc = false
 
