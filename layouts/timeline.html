@@ -1,0 +1,49 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description }}</div>
+  {{- end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content md-content">
+  {{ . }}
+</div>
+{{- end }}
+
+{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $total := len $pages }}
+
+<div class="timeline">
+  {{- range $pages.GroupByPublishDate "2006" }}
+  {{- if ne .Key "0001" }}
+  <section class="timeline-year">
+    <h2 class="timeline-year-title" id="{{ .Key }}">
+      <a class="timeline-year-link" href="#{{ .Key }}">{{ .Key }}</a>
+      <sup class="timeline-count">{{ len .Pages }}</sup>
+    </h2>
+
+    {{- range .Pages.GroupByDate "2006-01" }}
+    {{- $month := (index (split .Key "-") 1) | int }}
+    <div class="timeline-month">
+      <h3 class="timeline-month-title" id="{{ .Key }}">{{ $month }} 月</h3>
+      <ul class="timeline-list">
+        {{- range .Pages }}
+        <li class="timeline-item">
+          <span class="timeline-date">{{ .Date.Format "01-02" }}</span>
+          <a class="timeline-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
+  {{- end }}
+
+  <p class="timeline-total">共 {{ $total }} 篇</p>
+</div>
+
+{{- end }}{{/* end main */}}

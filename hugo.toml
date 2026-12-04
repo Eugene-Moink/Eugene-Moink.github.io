@@ -57,6 +57,11 @@ enableEmoji = true
   weight = 10
 
 [[menu.main]]
+  name = "时间轴"
+  url = "/timeline/"
+  weight = 15
+
+[[menu.main]]
   name = "归档"
   url = "/archives/"
   weight = 20
