@@ -1,0 +1,39 @@
+baseURL = "https://eugene-moink.github.io/"
+locale = "zh-cn"
+defaultContentLanguage = "zh"
+title = "小狼的博客"
+theme = "PaperMod"
+hasCJKLanguage = true
+enableRobotsTXT = true
+enableEmoji = true
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  description = "计科在读，记录学习、踩坑和一些想不明白的事"
+  author = "小狼"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "你好，我是小狼"
+    Content = "计科在读。这里记下学到的、踩过的坑，和一些还没想明白的事。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/Eugene-Moink"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
