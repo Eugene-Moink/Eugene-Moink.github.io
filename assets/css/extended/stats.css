@@ -1,0 +1,14 @@
+/* 页脚访问统计（不蒜子） */
+
+.site-stats {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  color: var(--secondary);
+}
+
+.site-stats span {
+  white-space: nowrap;
+}

@@ -20,7 +20,7 @@ enableEmoji = true
   comments = true
   defaultTheme = "auto"
   ShowReadingTime = true
-  ShowShareButtons = true
+  ShowShareButtons = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
@@ -83,3 +83,8 @@ enableEmoji = true
   name = "关于"
   url = "/about/"
   weight = 40
+
+[[menu.main]]
+  name = "搜索"
+  url = "/search/"
+  weight = 20
