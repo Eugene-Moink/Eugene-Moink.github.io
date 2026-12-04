@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.windows": {
+    "Path": "C:\\Users\\Moink\\AppData\\Local\\Microsoft\\WinGet\\Links;${env:Path}"
+  }
+}
