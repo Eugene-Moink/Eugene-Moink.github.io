@@ -32,7 +32,7 @@
       <ul class="timeline-list">
         {{- range .Pages }}
         <li class="timeline-item">
-          <span class="timeline-date">{{ .Date.Format "01-02" }}</span>
+          <span class="timeline-date">{{ .Date.Format "01-02 15:04" }}</span>
           <a class="timeline-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
         </li>
         {{- end }}
