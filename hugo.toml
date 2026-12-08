@@ -76,3 +76,9 @@ enableEmoji = true
   name = "搜索"
   url = "/search/"
   weight = 20
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['$$', '$$'], ['\[', '\]']]
+    inline = [['$', '$'], ['\(', '\)']]
