@@ -2,8 +2,8 @@
 title = 'abc448_c'
 date = '2026-12-08T20:44:59+08:00'
 draft = false
-tags = ["随笔"]
-categories = ["生活"]
+tags = ["题解"]
+categories = ["做题"]
 +++
 
 ### 题目概括

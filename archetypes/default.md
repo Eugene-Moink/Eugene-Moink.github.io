@@ -2,6 +2,6 @@
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 date = '{{ .Date }}'
 draft = true
-tags = []
-categories = []
+tags = ["题解"]
+categories = ["做题"]
 +++

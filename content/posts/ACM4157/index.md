@@ -2,10 +2,9 @@
 title = '琪露诺的 K 维偏序'
 date = '2026-12-13T19:33:59+08:00'
 draft = false
-tags = []
-categories = []
+tags = ["题解"]
+categories = ["做题"]
 +++
-
 
 ## 题意
 
@@ -18,7 +17,6 @@ categories = []
 **数据范围：** $1 \le n, q \le 10^5$，$1 \le a_1 \le a_2 \le \dots \le a_n \le 10^9$，$1 \le k_i \le n$，$1 \le x_i \le 10^9$。
 
 **输出大小写不敏感**，`Yes`、`yes`、`yEs` 均视为肯定回答。
-
 
 ## 思路
 
