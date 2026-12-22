@@ -8,6 +8,8 @@ categories = ["做题"]
 
 ### C - Unification 题解
 
+[题目链接](https://atcoder.jp/contests/abc120/tasks/abc120_c?lang=en)
+
 #### 题目分析
 
 本题给定一个由 `0`（红）和 `1`（蓝）组成的垂直堆叠方块序列，每次可以消除一对**相邻**且颜色不同的方块，消除后上方方块自动下落。求最多能消除多少个方块。
