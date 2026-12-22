@@ -1,11 +1,10 @@
 +++
 title = 'P1090'
 date = '2026-12-14T19:37:51+08:00'
-draft = true
+draft = false
 tags = ["题解"]
 categories = ["做题"]
 +++
-
 
 ### P1090 [NOIP 2004 提高组] 合并果子 题解
 
