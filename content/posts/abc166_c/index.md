@@ -62,9 +62,6 @@ for (int x : adj[i])
 #### 参考代码
 
 ```cpp
-#include <bits/stdc++.h>
-using namespace std;
-
 void solve()
 {
     int n, m;
@@ -106,14 +103,6 @@ void solve()
     cout << answer << '\n';
 }
 
-int main()
-{
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
-    solve();
-    return 0;
-}
 ```
 
 #### 复杂度分析
